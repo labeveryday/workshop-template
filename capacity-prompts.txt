@@ -1,0 +1,22 @@
+Spin up a Linode GPU instance to serve a 7B model on vLLM and tell me the hourly cost
+How do I create an LKE cluster with a dedicated GPU node pool in the Frankfurt region?
+Show me which of my Linodes are running and what plans they're on
+Write a Kubernetes manifest for a vLLM deployment with two replicas behind a NodeBalancer
+What's the cheapest Akamai region to run inference for users in Southeast Asia?
+My vLLM pod keeps getting OOMKilled. How do I tune gpu-memory-utilization?
+Explain the difference between Object Storage and Block Storage on Akamai Cloud
+Generate a NodeBalancer config that load-balances across three backend Linodes
+How much would 200 students each on a single-GPU RTX 4000 Ada instance cost for two hours?
+Help me set up a VPC and put my LKE worker nodes on a private subnet
+Draft a Terraform snippet to provision an Object Storage bucket with a scoped access key
+Why is my time-to-first-token spiking when concurrency goes above 16 requests?
+What metrics should I watch to know my GPU is saturated and preemption is starting?
+Compare hosting my own Qwen on vLLM versus calling a per-token hosted API
+Walk me through resizing a Linode from 8GB to 16GB with minimal downtime
+Create a system prompt for a read-only solution-architect assistant over my Akamai account
+How do I store agent conversation sessions in an S3-compatible bucket from Python?
+Show the kubectl commands to roll out a new vLLM image and watch the rollout status
+Estimate the monthly bill for a 4-node LKE cluster plus one NodeBalancer and 100GB egress
+What's the safest way to gate a delete-instance action so a model can't run it unattended?
+Route a fast small model and a smart large model behind one gateway endpoint
+Set up a Prometheus scrape for vllm:num_requests_waiting and alert when it stays above zero

@@ -1,0 +1,14 @@
+# Auto-installed by the akamai-workshop-platform at pod startup.
+# Lean on purpose. Pins are >= minimums, one per line.
+
+# LLM client: the OpenAI SDK pointed at your vLLM OpenAI-compatible endpoint.
+openai>=1.40
+
+# HTTP for scraping the vLLM /metrics Prometheus endpoint.
+requests>=2.31
+
+# S3-compatible client for your Akamai Object Storage session bucket.
+boto3>=1.34
+
+# Plots for throughput / latency / KV-cache curves (notebooks guard this import).
+matplotlib>=3.8
